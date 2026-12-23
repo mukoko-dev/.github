@@ -24,7 +24,7 @@
 | § 05 The Four Pillars | Rewritten for v5 technology: MongoDB, SiafuDB, WorkOS, Mzizi, and Rust underneath every surface — Astro on the web, native UI on each phone platform. Open Source & Sovereign now states plainly that not everything we run is open source. |
 | § 06 Ubuntu | Adds the Bundu doctrine: the Five Pillars of belonging and the Five Principles of practised value. |
 | § 07 Covenants | Oaths unchanged. Signs and consequences rewritten honestly — especially One (personal data) and Five (open source). |
-| § 08 Ubuntu Economics | All four tokens issued by the Bundu Foundation. Events named as the first revenue engine. NFT ticketing dropped. |
+| § 08 Ubuntu Economics | The four tokens are a proposal, and no issuer is set. Events named as the first revenue engine. NFT ticketing dropped. |
 | § 09 Sovereignty | Major rewrite. The tiered sovereignty register replaces "no proprietary dependencies." "Speed is rented. Truth is owned." becomes a goal we measure ourselves against, not a claim we have already met. |
 | § 10 The Hive | Bundu Foundation replaces the Mukoko Foundation (Mauritius, dissolved). The Nyuchi product set is open, not seven. Kweli and Mzizi join the hive. |
 | § 11 The Vision | Stage 1 begins with one identity and is fulfilled by the Twin. |
@@ -299,7 +299,7 @@ We reject surveillance capitalism. We reject the attention economy. We reject da
 
 **The first fire to earn its keep is the gathering.** Mukoko Events is where our revenue begins: tools for organisers, fair per-ticket fees, and payments that work for the informal and community events the incumbents ignore — the church fundraiser, the township football tournament, the nhimbe itself. We dropped NFT ticketing; it solved a problem our communities do not have.
 
-The MUKOKO economic system is designed as four tokens, all issued and governed by the **Bundu Foundation**.
+The MUKOKO economic system is designed as four tokens. They are a proposal, not on the roadmap, and no issuer is set.
 
 The **MIT** (MUKOKO Identity Token) is soulbound — permanently yours, non-transferable, anchored to your date of birth, participating in three temporal pools whose value rises as the community ages together. It is not a currency. It is your temporal identity in the ecosystem. When you pass, your MIT becomes ancestral: your age fixes, your governance weight rests, and the patterns you chose to preserve join the continental heritage commons.
 
@@ -345,7 +345,7 @@ We are building from Zimbabwe — a country that has survived economic collapse,
 
 Mukoko does not stand alone. It is one of three pillars of an ecosystem.
 
-**The Bundu Foundation** stewards the commons. It owns the standards, the doctrine, and the open projects — Mzizi, SiafuDB, NTL, the Zimbabwe Information Platform, Harare Metro, Bundu Education — and it will be the sole issuer of all four tokens. It sits at the top of the stack, so that the community's voice is embedded in the ecosystem's governance rather than bolted on afterwards. Its incorporation is our next legal step.
+**The Bundu Foundation** stewards the commons. It owns the standards, the doctrine, and the open projects — Mzizi, SiafuDB, NTL, the Zimbabwe Information Platform, Harare Metro, Bundu Education. It sits at the top of the stack, so that the community's voice is embedded in the ecosystem's governance rather than bolted on afterwards. Its incorporation is our next legal step.
 
 **Nyuchi Africa** operates everything that runs — identity, the API gateway, the databases, the pipelines, the edge — and builds the enterprise products: an open and growing set of doors into the ecosystem. Today they include the Nyuchi API Platform, Web Services, Learning, Medical, Logistics, Tools, Pay, Masasa, and StationKit, the solar-powered weather and soil station built for African smallholder farms. A doctor on Nyuchi Medical and a patient on Mukoko Health will be in the same world, connected through the same Mukoko Account.
 
