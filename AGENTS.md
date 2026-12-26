@@ -61,9 +61,11 @@ their `llms.txt` files.
    serving. Requests have timeouts and size limits. Services shut down
    gracefully. `/health` is liveness and `/ready` checks each dependency. The
    version reported is the real release, never hard-coded.
-3. **Everything ships to production.** Merges to `main` ship through the
-   merge queue. Deploys run on every push to `main`, with no variable
-   gates. A missing secret fails loudly, never silently skips.
+3. **A release goes live, a merge does not.** Merges to `main` land through
+   the merge queue and are built once, off the live site. A minor or major
+   release, made by a person, is what goes live (see Vercel builds). There
+   are no variable gates. A missing secret fails loudly, never silently
+   skips.
 4. **Never close a conflicting PR.** Resolve the conflict and keep every
    feature.
 5. **Think as a data scientist, a software engineer, a psychologist and an
@@ -84,12 +86,13 @@ published packages, are capped within their major (`>=x <next-major`).
 
 - Trunk-based: `main` is the only long-lived branch. There is no `staging`
   branch and no `staging` environment. Work branches off `main` and PRs
-  land in `main`; every merge is a release (see Versioning in
-  `nyuchi/.github`'s AGENTS.md). Never hand-edit a version to a major.
+  land in `main`; every merge is tagged as the next patch by itself. A
+  minor or a major is made by a person. Agents never make one, or push a
+  tag that ends in `.0`, unless the owner asks for that release.
 - Branch prefixes: `feat/`, `fix/`, `docs/`, or `claude/` for agent work.
 - PR titles are Conventional Commits: lowercase, imperative subject, no
   trailing period (a subject starting with an all-caps word fails). The
-  title decides the bump: `feat:` is a minor, anything else a patch.
+  title does not choose the version.
 - Merges into `main` are squash through the merge queue
   (`gh pr merge <n> --squash --auto`); the squash body keeps every commit
   message (`COMMIT_MESSAGES`). Updating a branch with its base is fine.
@@ -107,6 +110,23 @@ published packages, are capped within their major (`>=x <next-major`).
 - Advisory waivers are org-level only (`AUDIT_ALLOW_GHSAS` in
   `nyuchi/.github`), each with a reason and a review date; a repo cannot
   waive its own advisory.
+
+## Vercel builds
+
+Owner decision, 2026-12-26, for every org: only a minor or major release goes
+live.
+
+| Event                                                | Built on Vercel              | Live |
+| ---------------------------------------------------- | ---------------------------- | ---- |
+| Pull request, merge queue, Dependabot                | No                           | No   |
+| Merge to `main` (automatic patch)                    | Once, at its own address     | No   |
+| Minor or major made by a person (`vX.Y.0`, `vX.0.0`) | Uses the build that is there | Yes  |
+
+- An urgent fix goes live the same way: a person makes a minor.
+- To look at one pull request, name the branch `preview/...` or put
+  `[preview]` in the message of its last commit. A skipped build reports
+  success, so it never holds up a merge.
+- Until a repository has `go-live.yml`, its merges to `main` still go live.
 
 ## Checks that gate every pull request
 
@@ -129,7 +149,7 @@ all lowercase, and there is no `staging`:
 
 - Restrict `release` and `production` to `v*` tags, and to `main` as well
   where the workflow deploys by push or dispatch from `main`. No required
-  reviewers: releases are automatic.
+  reviewers: a person has already made the release.
 - GitHub cannot rename an environment: create the new one, change every
   workflow, merge, then delete the old one. Never delete one whose secrets
   you cannot recreate.
