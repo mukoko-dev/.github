@@ -14,33 +14,34 @@ _Ndiri nekuti tiri — I am because we are._
 ## What Mukoko is
 
 Mukoko — Shona for _beehive_ — is the consumer surface of the Bundu
-ecosystem: seventeen mini-apps, four substrate components and one
-Mukoko Account. It is the first tenant of the infrastructure Nyuchi
-Africa operates, and it is governed by the Bundu Foundation.
+ecosystem: an open set of mini-apps, founded with seventeen, four
+substrate components and one Mukoko Account. It is the first tenant of
+the infrastructure Nyuchi Africa operates, and it is governed by the
+Bundu Foundation.
 
 Every mini-app works in three modes at once: **Musha** (home, the
 experience you use), **Basa** (work, the service other apps use) and
 **Nhaka** (heritage, what it gives the open commons).
 
-The [Mukoko Manifesto v5.0.0](./canonical/MUKOKO_MANIFESTO.md) is the
+The [Mukoko Manifesto v5.0.1](./canonical/MUKOKO_MANIFESTO.md) is the
 platform's philosophy and its Seven Covenants. The technical detail,
 and the status of every component, is in
-[the Nyuchi Architecture v5.0.0](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md),
-which wins wherever two documents disagree.
+[the Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md).
+Names, owners and statuses come from
+[the ecosystem record](https://standards.bundu.org/ecosystem.jsonld).
 
 ## What you can use today
 
-| Product                    | Where                                              | Status |
-| -------------------------- | -------------------------------------------------- | ------ |
-| Mukoko Account (Mukoko ID) | [accounts.mukoko.com](https://accounts.mukoko.com) | Live   |
-| Mukoko Events              | [events.mukoko.com](https://events.mukoko.com)     | Live   |
-| Mukoko News                | [news.mukoko.com](https://news.mukoko.com)         | Live   |
-| Mukoko Weather             | [weather.mukoko.com](https://weather.mukoko.com)   | Live   |
-| Mukoko Kweli (Places)      | [kweli.mukoko.com](https://kweli.mukoko.com)       | Live   |
+| Product                    | Where                                              | Status     |
+| -------------------------- | -------------------------------------------------- | ---------- |
+| Mukoko Account (Mukoko ID) | [accounts.mukoko.com](https://accounts.mukoko.com) | Production |
+| Mukoko Events              | [events.mukoko.com](https://events.mukoko.com)     | Production |
+| Mukoko News                | [news.mukoko.com](https://news.mukoko.com)         | Production |
+| Mukoko Weather             | [weather.mukoko.com](https://weather.mukoko.com)   | Production |
+| Mukoko Kweli (Places)      | [kweli.mukoko.com](https://kweli.mukoko.com)       | Production |
 
-The status of all
-seventeen is in
-[the Architecture, §10](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md#10-the-seventeen-mini-apps).
+The status of every mini-app is in
+[the ecosystem record](https://standards.bundu.org/ecosystem.jsonld).
 Barstool is folded into Mukoko Kweli.
 
 ## How Mukoko apps reach data
