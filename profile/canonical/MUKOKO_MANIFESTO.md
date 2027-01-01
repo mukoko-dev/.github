@@ -15,7 +15,7 @@
 
 Mini-apps are an open set, founded with seventeen. The ecosystem has four pillars: Bundu Labs, Nyuchi Africa, Mukoko and Shamwari AI. Until the Bundu Foundation is registered, it governs and controls the standards, the doctrine and the open projects; it doesn't own them. SiafuDB-Kuzu is retired and leaves the list of open infrastructure. Forty interest categories is the aim, not a measured total. The seven oaths are unchanged.
 
-Owner decision, 1 January 2027: the four tokens stay as a proposed future project, in planning. Section 8 keeps the design and now says so plainly.
+Owner decision, 1 January 2027: the four tokens stay as a proposed future project. Section 8 keeps the design and now says so plainly.
 
 ## v5.0.0 Changelog
 
@@ -301,11 +301,11 @@ We reject surveillance capitalism. We reject the attention economy. We reject da
 **Premium features** — enhanced tools for organisers, creators, and power users.
 **Creator economy** — a small share when creators monetise; they keep 80% or more.
 **Enterprise partnerships** — Nyuchi products and API access for African businesses.
-**Token economy** (proposed, in planning) — minimal, transparent fees on token exchanges.
+**Token economy** (proposed) — minimal, transparent fees on token exchanges.
 
 **The first fire to earn its keep is the gathering.** Mukoko Events is where our revenue begins: tools for organisers, fair per-ticket fees, and payments that work for the informal and community events the incumbents ignore — the church fundraiser, the township football tournament, the nhimbe itself. We dropped NFT ticketing; it solved a problem our communities do not have.
 
-The MUKOKO economic system is designed as four tokens. **They are a proposed future project, in planning.** None has been issued, none is on sale, and no chain and no issuer have been chosen. What follows describes the proposed design.
+The MUKOKO economic system is designed as four tokens. **The MUKOKO tokens are a proposed future project. None has been issued, none is on sale, and no chain or issuer has been chosen.** What follows describes the proposed design.
 
 The **MIT** (MUKOKO Identity Token) is soulbound — permanently yours, non-transferable, anchored to your date of birth, participating in three temporal pools whose value rises as the community ages together. It is not a currency. It is your temporal identity in the ecosystem. When you pass, your MIT becomes ancestral: your age fixes, your governance weight rests, and the patterns you chose to preserve join the continental heritage commons.
 
