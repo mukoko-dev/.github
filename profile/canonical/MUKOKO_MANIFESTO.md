@@ -2,14 +2,20 @@
 
 ### Your Identity. Your Sovereignty. Your Honey.
 
-**Version:** 5.0.0
-**Date:** October 2026
+**Version:** 5.0.1
+**Date:** January 2027
 **Type:** Platform Philosophy
 **Supersedes:** The Mukoko Manifesto v4.0.1 and v4.0.2
 **Owner:** Mukoko — Africa's Super App
 **Built by:** Nyuchi Africa · **Governed by:** the Bundu Foundation
 
 ---
+
+## v5.0.1 (1 January 2027)
+
+Mini-apps are an open set, founded with seventeen. The ecosystem has four pillars: Bundu Labs, Nyuchi Africa, Mukoko and Shamwari AI. Until the Bundu Foundation is registered, it governs and controls the standards, the doctrine and the open projects; it doesn't own them. SiafuDB-Kuzu is retired and leaves the list of open infrastructure. Forty interest categories is the aim, not a measured total. The seven oaths are unchanged.
+
+Owner decision, 1 January 2027: the four tokens stay as a proposed future project, in planning. Section 8 keeps the design and now says so plainly.
 
 ## v5.0.0 Changelog
 
@@ -81,7 +87,7 @@ Mukoko is not "Africa's answer to WeChat" — though others will describe it tha
 
 **Mukoko is Africa's super app.** A digital ecosystem built on Ubuntu philosophy, rooted in Shona culture, and designed to give every African user sovereignty over their identity, their data, their intelligence, and their digital future.
 
-Mukoko is seventeen mini-apps — each a standalone experience — and each operates in three modes at once. In **Musha** (home), it is the room you live in. In **Basa** (work), it is the foundation the rest of the building stands on. In **Nhaka** (heritage), it is the gift you leave for those who come after — anonymised data flowing into the continental knowledge commons.
+Mukoko began as seventeen mini-apps, and it grows. Each is a standalone experience, and each operates in three modes at once. In **Musha** (home), it is the room you live in. In **Basa** (work), it is the foundation the rest of the building stands on. In **Nhaka** (heritage), it is the gift you leave for those who come after — anonymised data flowing into the continental knowledge commons.
 
 This tri-mode rule is recursive. It governs every app, every piece of infrastructure, and every data flow. If something cannot answer three questions — what does it do for the person, what does it give other services, what does it contribute to the commons — it does not belong in the architecture.
 
@@ -93,7 +99,7 @@ This tri-mode rule is recursive. It governs every app, every piece of infrastruc
 **Mukoko Weather** — weather that answers the question most weather apps skip: given this weather, can I do the thing I need to do today? Planting, spraying, open-pit work, a long drive, a match.
 **Mukoko Kweli** — the Africa Trust Platform. One canonical, verified page for every place in the graph, from a national park to a street vendor, with a trust score that travels across the ecosystem.
 
-The rest of the seventeen are designed and coming. The difference between a super app and a collection of apps is the difference between a city and a shopping mall. A mall is shops sharing a building. A city is an organism where every part interacts with every other part. We are building a city — and we are building it district by district, with people already living in the first ones.
+The rest are designed and coming. The difference between a super app and a collection of apps is the difference between a city and a shopping mall. A mall is shops sharing a building. A city is an organism where every part interacts with every other part. We are building a city — and we are building it district by district, with people already living in the first ones.
 
 ---
 
@@ -111,10 +117,10 @@ So the fire is lit first where people already gather. Mukoko Events grew out of 
 
 The communal fire is where African communities have always gathered. Stories were told there. Decisions were made there. Ubuntu was *lived* there.
 
-Seventeen layers, each a mini-app, each a service, each a contribution:
+The first seventeen layers, each a mini-app, each a service, each a contribution:
 
 ```
-MUKOKO SUPER APP — 17 Mini-Apps
+MUKOKO SUPER APP: the founding seventeen
 
 🔥 Campfire         — Communication      🚌 Transport        — Movement
 ⚡ Pulse            — Discovery          📅 Planner          — Organisation
@@ -127,7 +133,7 @@ MUKOKO SUPER APP — 17 Mini-Apps
 📍 Places           — Geography
 ```
 
-The Weather inside a Mukoko Events listing is real because the Weather service is live. The place on an event page is a Kweli place with a verified identity. This is how one coherent world begins: not with seventeen apps at once, but with the first few already talking to each other.
+The Weather inside a Mukoko Events listing is real because the Weather service is live. The place on an event page is a Kweli place with a verified identity. This is how one coherent world begins: not with every app at once, but with the first few already talking to each other.
 
 ---
 
@@ -143,7 +149,7 @@ Most platforms build a model of you on *their* servers, train *their* AI on *you
 
 Your Twin will unify three things other platforms keep apart: your data, your AI, and your identity. Your data feeds your AI. Your AI shapes your identity. Your identity determines what you pay attention to, which creates new data. One loop. One living digital self.
 
-It will learn across all seventeen mini-apps, on your device, at native speed. Your personal data will be a graph — your relationships, interests, activities, and context as connected nodes — so that Shamwari reasons over connections, not keywords. It will also learn from the community through the open data commons. *I am because we are.* My Twin is mine, enriched by us.
+It will learn across every mini-app, on your device, at native speed. Your personal data will be a graph — your relationships, interests, activities, and context as connected nodes — so that Shamwari reasons over connections, not keywords. It will also learn from the community through the open data commons. *I am because we are.* My Twin is mine, enriched by us.
 
 When you talk to your Twin, you will be talking to **Shamwari** — *friend* in Shona. A friend serves; a friend does not control. The name is the constraint.
 
@@ -172,7 +178,7 @@ Every architectural decision flows from four pillars. They are constraints befor
 
 **Mobile-First.** Small screens, limited battery, constrained data, budget hardware. Our live apps are installable, fast, and built to the strictest accessibility standard we know (AAA contrast, and the [Bundu floor](https://standards.bundu.org/bundu-floor/): 45-pixel touch targets). Underneath every surface we are building one core in Rust — the database, the sync, the safety gates, the cryptography — written once and carried everywhere. On top of it, each surface speaks its own language: Astro on the web, Swift on iOS, Kotlin on Android, ArkTS on HarmonyOS. Native interfaces, so that no single company controls the runtime of Africa's digital future; one Rust core, so that the guarantees are identical on every one of them. Until the native apps arrive, we ship to the web, where every phone already is.
 
-**Open Source & Sovereign.** We build on ground that no corporation can pull from under us — and where we cannot yet, we say so and name the way out. Our frontier infrastructure is open: SiafuDB, SiafuDB-Kuzu and NTL under Apache 2.0; Mukoko Events and Mukoko Weather under MIT; Zimbabwe's travel guide under Creative Commons. **Not everything we run is open source, and that is a decision, not an accident.** Our data runs on MongoDB Atlas and Supabase. Identity runs on WorkOS. Our apps are hosted on Vercel and Cloudflare. Shamwari currently thinks with a model we did not train. Each of these sits in a published sovereignty register with a risk tier and an exit path. Flutter, Couchbase, and Databricks remain prohibited.
+**Open Source & Sovereign.** We build on ground that no corporation can pull from under us — and where we cannot yet, we say so and name the way out. Our frontier infrastructure is open: SiafuDB and NTL under Apache 2.0; Mukoko Events and Mukoko Weather under MIT; Zimbabwe's travel guide under Creative Commons. **Not everything we run is open source, and that is a decision, not an accident.** Our data runs on MongoDB Atlas and Supabase. Identity runs on WorkOS. Our apps are hosted on Vercel and Cloudflare. Shamwari currently thinks with a model we did not train. Each of these sits in a published sovereignty register with a risk tier and an exit path. Flutter, Couchbase, and Databricks remain prohibited.
 
 **Open Data.** Platform-level, anonymised, aggregate data is not Mukoko's moat. It is Mukoko's gift to Africa. Researchers, journalists, governments, NGOs, and developers should be able to ask what the community collectively knows. The first gift is already flowing: weather observations from community stations are validated and published onward to the open forecasting commons, and the Zimbabwe travel guide is free for anyone to reuse. The commons we are building — Apache Flink stripping every trace of personal data, Apache Doris holding what remains — will make the interface to Africa's knowledge a conversation, not a query language.
 
@@ -255,7 +261,7 @@ Manifestos are easy to write. The harder thing is specificity — and the hardes
 
 **Covenant Five: We will never choose proprietary technology when open source is adequate.**
 
-*The Sign:* The frontier infrastructure we write is open: SiafuDB, SiafuDB-Kuzu, and NTL under Apache 2.0; Mukoko Events, Mukoko Weather, and our tools under MIT; the Zimbabwe travel guide under Creative Commons. Public by default, private only when necessary.
+*The Sign:* The frontier infrastructure we write is open: SiafuDB and NTL under Apache 2.0; Mukoko Events, Mukoko Weather, and our tools under MIT; the Zimbabwe travel guide under Creative Commons. Public by default, private only when necessary.
 
 *The word that matters is* adequate. Where we run proprietary or source-available technology — MongoDB Atlas, WorkOS, Vercel, Cloudflare, the model behind Shamwari — it is because no open alternative was adequate for us yet, at our size and with our team. Every one is recorded in a published sovereignty register with a risk tier and an exit path. Some of our code is private, because it holds security, customer data handling, or commercial advantage. Most is not.
 
@@ -295,11 +301,11 @@ We reject surveillance capitalism. We reject the attention economy. We reject da
 **Premium features** — enhanced tools for organisers, creators, and power users.
 **Creator economy** — a small share when creators monetise; they keep 80% or more.
 **Enterprise partnerships** — Nyuchi products and API access for African businesses.
-**Token economy** — minimal, transparent fees on token exchanges.
+**Token economy** (proposed, in planning) — minimal, transparent fees on token exchanges.
 
 **The first fire to earn its keep is the gathering.** Mukoko Events is where our revenue begins: tools for organisers, fair per-ticket fees, and payments that work for the informal and community events the incumbents ignore — the church fundraiser, the township football tournament, the nhimbe itself. We dropped NFT ticketing; it solved a problem our communities do not have.
 
-The MUKOKO economic system is designed as four tokens. They are a proposal, not on the roadmap, and no issuer is set.
+The MUKOKO economic system is designed as four tokens. **They are a proposed future project, in planning.** None has been issued, none is on sale, and no chain and no issuer have been chosen. What follows describes the proposed design.
 
 The **MIT** (MUKOKO Identity Token) is soulbound — permanently yours, non-transferable, anchored to your date of birth, participating in three temporal pools whose value rises as the community ages together. It is not a currency. It is your temporal identity in the ecosystem. When you pass, your MIT becomes ancestral: your age fixes, your governance weight rests, and the patterns you chose to preserve join the continental heritage commons.
 
@@ -343,15 +349,15 @@ We are building from Zimbabwe — a country that has survived economic collapse,
 
 ### The hive is bigger than the app.
 
-Mukoko does not stand alone. It is one of three pillars of an ecosystem.
+Mukoko does not stand alone. It is one of the four pillars of the Bundu ecosystem, with Bundu Labs, Nyuchi Africa and Shamwari AI.
 
-**The Bundu Foundation** stewards the commons. It owns the standards, the doctrine, and the open projects — Mzizi, SiafuDB, NTL, the Zimbabwe Information Platform, Harare Metro, Bundu Education. It sits at the top of the stack, so that the community's voice is embedded in the ecosystem's governance rather than bolted on afterwards. Its incorporation is our next legal step.
+**The Bundu Foundation** stewards the commons. It governs and controls the standards, the doctrine, and the open projects — Mzizi, SiafuDB, NTL, the Zimbabwe Information Platform, Harare Metro, Bundu Education. It sits at the top of the stack, so that the community's voice is embedded in the ecosystem's governance rather than bolted on afterwards. Its incorporation is our next legal step.
 
 **Nyuchi Africa** operates everything that runs — identity, the API gateway, the databases, the pipelines, the edge — and builds the enterprise products: an open and growing set of doors into the ecosystem. Today they include the Nyuchi API Platform, Web Services, Learning, Medical, Logistics, Tools, Pay, Masasa, and StationKit, the solar-powered weather and soil station built for African smallholder farms. A doctor on Nyuchi Medical and a patient on Mukoko Health will be in the same world, connected through the same Mukoko Account.
 
-**Mukoko** is the surface people live in — seventeen mini-apps, all drawing from the same geographic knowledge graph that Mukoko Kweli verifies. Kweli has grown out of Barstool: what began as reviews of bars and restaurants is now the trust page for every place in Africa, from a national park to a street vendor. A place verified once in Kweli carries its trust everywhere. An event on Mukoko Events shows weather from Mukoko Weather. A station in a farmer's field improves the forecast for the whole district.
+**Mukoko** is the surface people live in: a growing set of mini-apps, all drawing from the same geographic knowledge graph that Mukoko Kweli verifies. Kweli has grown out of Barstool: what began as reviews of bars and restaurants is now the trust page for every place in Africa, from a national park to a street vendor. A place verified once in Kweli carries its trust everywhere. An event on Mukoko Events shows weather from Mukoko Weather. A station in a farmer's field improves the forecast for the whole district.
 
-Every surface in the hive shares the same forty interest categories, the same identity, the same design system, the same Ubuntu doctrine, and the same commitment to African sovereignty.
+Every surface in the hive shares the same set of interest categories (forty is the aim), the same identity, the same design system, the same Ubuntu doctrine, and the same commitment to African sovereignty.
 
 Nyuchi Africa is governed by a three-way voting lock — the founder, the family, and the Bundu Foundation. Investors are welcome to invest in the idea and in the community; they hold economic shares, not the steering wheel. That structure is being formalised now.
 
