@@ -152,6 +152,10 @@ lint / markdownlint
 lint / yamllint
 ```
 
+In the private repositories listed in `org-lint.yml`, all of which have a merge
+queue, these checks report as skipped on the pull request and run in full in
+the merge queue, so one change is linted once.
+
 A repository therefore needs **no `lint.yml` of its own and no lint config
 files**. A repository that already has a `lint.yml` caller may keep it; the
 org-required run is what the ruleset counts.
